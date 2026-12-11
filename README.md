@@ -41,6 +41,12 @@ Star counts are as of 2026-12-07. Before installing any skill, read its files: a
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · MIT · 64.8K★ | Copywriting, CRO and content strategy prompts | A broad toolkit. Install only the skills you need, because too many skills dilute triggering. |
 | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · MIT · 2.2K★ | Predicting a reel's virality before posting | It's in beta. It scored our most-viewed reel's hook 27/100, so treat it as a prediction, not a result. |
 
+## Trading
+
+| Skill | What we used it for | Verdict / catch |
+|---|---|---|
+| [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) · MIT · 11.8K★ | 11 skills: scanner, news, entry/exit plans, sizing, risk check, alerts, a broker ticket for Alpaca, and a Congress trade tracker | Installed and kept on **paper trading**. Every order needs your explicit yes, and the risk check blocks trades over your limits. Not covered in a reel yet. This is not financial advice. |
+
 ## Our own tools
 
 - [claude-reel-engine](https://github.com/ZaibiMohammed/claude-reel-engine): reels rendered in code, with automatic QA.
